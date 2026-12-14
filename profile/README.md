@@ -26,4 +26,4 @@ We welcome developers from around the world to explore our projects, contribute 
 
 **Build. Innovate. Collaborate.**
 
-[GitHub](https://github.com/PRIME-DEV-LABS) · [Discord](https://discord.gg/5At3a9UEG4)
+[GitHub](https://github.com/PRIME-DEV-LABS) · [Discord](https://discord.gg/Jbe4SDQspc)
